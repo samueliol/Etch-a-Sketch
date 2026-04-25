@@ -1,11 +1,19 @@
+let btn = document.querySelector("#btn")
+btn.addEventListener("click", () => {
+    let num = parseInt(prompt("teste"))
+    genEas(num)
+} )
+
 let container = document.querySelector("#container")
-for (let i = 0; i < 256; i++){
-    let div = document.createElement("div")
-    div.style.margin = "1px"
-    div.style.height = "25px"
-    div.style.width = "25px"
-    div.style.backgroundColor = "pink"
-    div.addEventListener("mousemove", () => div.style.backgroundColor = "cyan")
-    container.appendChild(div)
+function genEas(num){
+    for (let i = 0; i < num * num; i++){
+        let div = document.createElement("div")
+        div.style.aspectRatio = "1 / 1"
+        div.style.background = "pink"
+        div.style.flex = `0 0 calc(100% /${num})`
+        div.addEventListener("mouseenter", () => div.style.backgroundColor = "cyan")
+        container.appendChild(div)
+    }
+
 }
 
