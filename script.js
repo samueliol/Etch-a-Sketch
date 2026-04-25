@@ -1,12 +1,14 @@
 let btn = document.querySelector("#btn")
 btn.addEventListener("click", () => {
-    let num = parseInt(prompt("teste"))
-    genEas(num)
+        container.textContent = ""
+        let num = parseInt(prompt("teste"))
+        genEas(num)
 } )
 
 let container = document.querySelector("#container")
 function genEas(num){
-    for (let i = 0; i < num * num; i++){
+    
+        for (let i = 0; i < num * num; i++){
         let div = document.createElement("div")
         div.style.aspectRatio = "1 / 1"
         div.style.background = "pink"
@@ -14,6 +16,7 @@ function genEas(num){
         div.addEventListener("mouseenter", () => div.style.backgroundColor = "cyan")
         container.appendChild(div)
     }
+
 
 }
 
