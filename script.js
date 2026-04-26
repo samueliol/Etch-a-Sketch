@@ -8,7 +8,11 @@ btn.addEventListener("click", () => {
         }
         genEas(num)
 } )
-
+function RandNumb(){
+    let rand = Math.trunc((Math.random() * 255) +1)
+    return rand
+}
+console.log(`rgb(${RandNumb()}, ${RandNumb()}, ${RandNumb()})`)
 let container = document.querySelector("#container")
 function genEas(num){
     
@@ -17,7 +21,7 @@ function genEas(num){
         div.style.aspectRatio = "1 / 1"
         div.style.background = "pink"
         div.style.flex = `0 0 calc(100% /${num})`
-        div.addEventListener("mouseenter", () => div.style.backgroundColor = "cyan")
+        div.addEventListener("mouseenter", () => div.style.backgroundColor = `rgb(${RandNumb()}, ${RandNumb()}, ${RandNumb()})`)
         container.appendChild(div)
     }
 
