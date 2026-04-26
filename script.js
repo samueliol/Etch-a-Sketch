@@ -2,6 +2,10 @@ let btn = document.querySelector("#btn")
 btn.addEventListener("click", () => {
         container.textContent = ""
         let num = parseInt(prompt("teste"))
+        while (num > 100){
+            window.alert("Error. Enter a number greater than 100")
+            num = parseInt(prompt("teste"))
+        }
         genEas(num)
 } )
 
